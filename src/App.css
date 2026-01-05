@@ -1,0 +1,14 @@
+.wrapper {
+  display: flex;
+  gap: 1rem;
+}
+
+.form {
+  flex: 1 1 150px;
+  display: flex;
+  flex-direction: column;
+}
+
+.cv {
+  flex: 2 1 300px;
+}
