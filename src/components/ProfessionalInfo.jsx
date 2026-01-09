@@ -1,7 +1,7 @@
 function ProfessionalInfo({
   startDate = 'Jan 2026',
   endDate = 'Jan 2026',
-  address = 'Earth',
+  companyAddress = 'Earth',
   companyName = 'Another AI startup',
   positionTitle = 'Engineer',
   workInfo = 'Did some enginnering work; oo wait, does that makes me an engineer?? noo waaayy..',
@@ -12,7 +12,7 @@ function ProfessionalInfo({
         <time dateTime={startDate}>{startDate}</time> –{' '}
         <time dateTime={endDate}>{endDate}</time>
         <br />
-        <span>{address}</span>
+        <span>{companyAddress}</span>
       </div>
 
       <div>

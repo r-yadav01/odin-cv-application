@@ -1,21 +1,29 @@
-function Forms({
-  setName,
-  setEmail,
-  setPhoneNumber,
-  setSchool,
-  setDegree,
-  setSchoolStart,
-  setSchoolEnd,
-  setWorkStart,
-  setWorkEnd,
-  setWorkPosition,
-  setWorkCompany,
-  setWorkDetails,
-}) {
+function Forms({ setFormFields, formFields }) {
+  function handleFieldUpdate(e) {
+    const { name, value } = e.target;
+    const updatedFormFields = { ...formFields, [name]: value };
+
+    setFormFields(updatedFormFields);
+  }
+
+  function handleDateUpdate(e) {
+    const newValue = e.target.value;
+    const formattedDate = formatDate(newValue);
+
+    // e.target.value = newValue;
+
+    console.log({ formattedDate });
+
+    const { name } = e.target;
+    const updatedFormFields = { ...formFields, [name]: formattedDate };
+
+    setFormFields(updatedFormFields);
+  }
+
   return (
-    <div className='allForms'>
+    <>
       <form
-        className='form basicInfo'
+        className='form'
         onSubmit={(e) => {
           e.preventDefault();
         }}
@@ -25,114 +33,142 @@ function Forms({
           type='text'
           id='name'
           name='name'
-          placeholder={name}
-          onChange={(e) => setName(e.target.value)}
+          value={formFields.name}
+          placeholder='john doe'
+          onChange={handleFieldUpdate}
         />
         <label htmlFor='email'>Email Address</label>
         <input
           type='email'
           name='email'
           id='email'
-          placeholder={email}
-          onChange={(e) => setEmail(e.target.value)}
+          value={formFields.email}
+          placeholder='example@email.com'
+          onChange={handleFieldUpdate}
         />
         <label htmlFor='phoneNumber'>Phone Number</label>
         <input
-          type='number'
+          type='tel'
           id='phoneNumber'
           name='phoneNumber'
-          placeholder={phoneNumber}
-          onChange={(e) => setPhoneNumber(e.target.value)}
+          value={formFields.phoneNumber}
+          placeholder='9876543210'
+          onChange={handleFieldUpdate}
+        />
+
+        <label htmlFor='address'>Address</label>
+        <input
+          type='text'
+          id='address'
+          name='address'
+          value={formFields.address}
+          onChange={handleFieldUpdate}
         />
       </form>
-      <form className='form'>
+
+      <form
+        className='form'
+        onSubmit={(e) => {
+          e.preventDefault();
+        }}
+      >
         <label htmlFor='schoolName'>School</label>
         <input
           type='text'
           id='schoolName'
           name='school'
-          onChange={(e) => {
-            setSchool(e.target.value);
-          }}
+          value={formFields.school}
+          placeholder='your school name'
+          onChange={handleFieldUpdate}
         />
         <label htmlFor='degreeName'>Degree</label>
         <input
           type='text'
           id='degreeName'
           name='degree'
-          onChange={(e) => {
-            setDegree(e.target.value);
-          }}
+          value={formFields.degree}
+          placeholder='qualification title'
+          onChange={handleFieldUpdate}
         />
+
         <label htmlFor='startDate'>Start Date</label>
         <input
           type='month'
           id='startDate'
-          name='schoolStartDate'
-          onChange={(e) => {
-            const formattedDate = formatDate(e.target.value);
-            setSchoolStart(formattedDate);
-          }}
+          name='schoolStart'
+          // value={formFields.schoolStartDate}
+          onChange={handleDateUpdate}
         />
-        Company Name
         <label htmlFor='endDate'>End Date</label>
         <input
           type='month'
           id='endDate'
-          name='schoolEndDate'
-          onChange={(e) => {
-            const formattedDate = formatDate(e.target.value);
-            setSchoolEnd(formattedDate);
-          }}
+          name='schoolEnd'
+          // value={formFields.schoolEndDate}
+          onChange={handleDateUpdate}
         />
       </form>
-      <form className='form'>
+
+      <form
+        className='form'
+        onSubmit={(e) => {
+          e.preventDefault();
+        }}
+      >
         <label htmlFor='companyName'>Company Name</label>
         <input
           type='text'
           id='companyName'
-          name='company'
-          onChange={(e) => {
-            setWorkCompany(e.target.value);
-          }}
+          name='workCompany'
+          value={formFields.workCompany}
+          placeholder='your previous work place'
+          onChange={handleFieldUpdate}
         />
         <label htmlFor='position'>Position Title</label>
         <input
           type='text'
           id='position'
-          name='position'
-          onChange={(e) => setWorkPosition(e.target.value)}
+          name='workPosition'
+          value={formFields.workPosition}
+          placeholder='work title'
+          onChange={handleFieldUpdate}
         />
         <label htmlFor='startDate'>Start Date</label>
         <input
           type='month'
           id='startDate'
-          name='workStartDate'
-          onChange={(e) => {
-            const formattedDate = formatDate(e.target.value);
-            setWorkStart(formattedDate);
-          }}
+          name='workStart'
+          // value={formFields.workStart}
+          onChange={handleDateUpdate}
         />
         <label htmlFor='endDate'>End Date</label>
         <input
           type='month'
           id='endDate'
-          name='workEndDate'
-          onChange={(e) => {
-            const formattedDate = formatDate(e.target.value);
-            setWorkEnd(formattedDate);
-          }}
+          name='workEnd'
+          // value={formFields.workEnd}
+          onChange={handleDateUpdate}
+        />
+
+        <label htmlFor='company_address'>Company address</label>
+        <input
+          type='text'
+          id='company_address'
+          name='workCompanyAddress'
+          value={formFields.workCompanyAddress}
+          placeholder='company address'
+          onChange={handleFieldUpdate}
         />
         <label htmlFor='work'>What Did You Do?</label>
         <textarea
           name='workDetails'
           id='work'
-          onChange={(e) => {
-            setWorkDetails(e.target.value);
-          }}
+          value={formFields.workDetails}
+          placeholder='what did you worked at this company?'
+          onChange={handleFieldUpdate}
         ></textarea>
       </form>
-    </div>
+    </>
   );
 }
 
@@ -150,3 +186,5 @@ function formatDate(inputtedDate) {
 
   return formattedDate;
 }
+
+export default Forms;

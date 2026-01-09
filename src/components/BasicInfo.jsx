@@ -10,7 +10,7 @@ function BasicInfo({
 
       <address>
         <a href={`mailto:${email}`}>{email}</a>
-        <a href={`tel:+41${phoneNumber}`}>+44 3245 5521 5521</a>
+        <a href={`tel:+41${phoneNumber}`}>{phoneNumber}</a>
         <span>{address}</span>
       </address>
     </header>
