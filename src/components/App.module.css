@@ -2,7 +2,7 @@
   display: flex;
   /* flex-wrap: wrap; */
   flex-direction: row-reverse;
-  height: 100vh;
+  /* height: 100vh; */
 }
 
 .forms {
@@ -14,16 +14,4 @@
 
 .cv {
   flex: 2;
-}
-
-.basicInfo {
-  /* flex: 1; */
-}
-
-.educationInfo {
-  /* flex: 1; */
-}
-
-.professionalInfo {
-  /* flex: 1; */
 }

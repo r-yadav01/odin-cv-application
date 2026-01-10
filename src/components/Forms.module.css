@@ -1,0 +1,19 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.basicInfo,
+.educationalInfo,
+.professionalInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.singleField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}

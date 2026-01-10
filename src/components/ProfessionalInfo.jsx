@@ -1,3 +1,5 @@
+import { formatDate } from './utils';
+
 function ProfessionalInfo({
   startDate = 'Jan 2026',
   endDate = 'Jan 2026',
@@ -9,8 +11,8 @@ function ProfessionalInfo({
   return (
     <article>
       <div>
-        <time dateTime={startDate}>{startDate}</time> –{' '}
-        <time dateTime={endDate}>{endDate}</time>
+        <time dateTime={startDate}>{formatDate(startDate)}</time> –{' '}
+        <time dateTime={endDate}>{formatDate(endDate)}</time>
         <br />
         <span>{companyAddress}</span>
       </div>

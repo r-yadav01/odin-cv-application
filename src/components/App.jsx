@@ -1,30 +1,27 @@
 import { useState } from 'react';
 import styles from './App.module.css';
-import Forms from './components/Forms';
-import BasicInfo from './components/BasicInfo';
-import EducationInfo from './components/EductionalInfo';
-import ProfessionalInfo from './components/ProfessionalInfo';
+import Forms from './Forms';
+import BasicInfo from './BasicInfo';
+import EducationInfo from './EductionalInfo';
+import ProfessionalInfo from './ProfessionalInfo';
 
 function App() {
   const [formFields, setFormFields] = useState({
-    name: undefined,
-    email: undefined,
-    phoneNumber: undefined,
-    address: undefined,
-    school: undefined,
-    degree: undefined,
-    schoolStart: undefined,
-    schoolEnd: undefined,
-    workStart: undefined,
-    workEnd: undefined,
-    workPosition: undefined,
-    workCompany: undefined,
-    workDetails: undefined,
-    workCompanyAddress: undefined,
+    name: '',
+    email: '',
+    phoneNumber: '',
+    address: '',
+    school: '',
+    degree: '',
+    schoolStart: '2025-01-01',
+    schoolEnd: '2025-01-01',
+    workStart: '2025-01-01',
+    workEnd: '2025-01-01',
+    workPosition: '',
+    workCompany: '',
+    workDetails: '',
+    workCompanyAddress: '',
   });
-
-  // console.clear();
-  // console.log({ name, email, phoneNumber });
 
   return (
     <>
@@ -38,7 +35,7 @@ function App() {
 
         <div className={styles.cv}>
           <section className={styles.basicInfo}>
-            <h2>Educational History</h2>
+            <h2>Basic Info</h2>
             <BasicInfo
               name={formFields.name}
               email={formFields.email}

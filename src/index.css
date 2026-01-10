@@ -59,7 +59,6 @@ h6 {
   text-wrap: balance;
 }
 
-/* Set shorter line heights on headings and interactive elements */
 h1,
 h2,
 h3,
@@ -70,9 +69,8 @@ label {
   line-height: 1.1;
 }
 
-/* Make sure textareas without a rows attribute are not tiny */
 textarea:not([rows]) {
-  min-height: 10em;
+  min-height: 5em;
 }
 
 #root,
@@ -80,6 +78,14 @@ textarea:not([rows]) {
   isolation: isolate;
 }
 
+body {
+  font-family: 'Google Sans Flex', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: 'slnt' 0, 'wdth' 100, 'GRAD' 0, 'ROND' 0;
+}
+
 * {
-  outline: 1px dashed red;
+  /* outline: 1px dashed red; */
 }
