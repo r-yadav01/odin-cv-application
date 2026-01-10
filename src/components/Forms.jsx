@@ -8,21 +8,6 @@ function Forms({ setFormFields, formFields }) {
     setFormFields(updatedFormFields);
   }
 
-  // function handleDateUpdate(e) {
-  //   const newValue = e.target.value;
-  //   console.log(newValue);
-  //   const formattedDate = newValue;
-
-  //   // e.target.value = newValue;
-
-  //   console.log({ formattedDate });
-
-  //   const { name } = e.target;
-  //   const updatedFormFields = { ...formFields, [name]: formattedDate };
-
-  //   setFormFields(updatedFormFields);
-  // }
-
   return (
     <>
       <form
@@ -119,6 +104,17 @@ function Forms({ setFormFields, formFields }) {
               id='endDate'
               name='schoolEnd'
               value={formFields.schoolEnd}
+              onChange={handleFieldUpdate}
+            />
+          </div>
+          <div className={styles.singleField}>
+            <label htmlFor='schoolAddress'>School Address</label>
+            <input
+              type='text'
+              id='schoolAddress'
+              name='schoolAddress'
+              value={formFields.schoolAddress}
+              placeholder='where is your school located'
               onChange={handleFieldUpdate}
             />
           </div>

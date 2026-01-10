@@ -15,6 +15,7 @@ function App() {
     degree: '',
     schoolStart: '2025-01-01',
     schoolEnd: '2025-01-01',
+    schoolAddress: '',
     workStart: '2025-01-01',
     workEnd: '2025-01-01',
     workPosition: '',
@@ -51,6 +52,7 @@ function App() {
               qualificationTitle={formFields.degree}
               startDate={formFields.schoolStart}
               endDate={formFields.schoolEnd}
+              address={formFields.schoolAddress}
             />
           </section>
 
