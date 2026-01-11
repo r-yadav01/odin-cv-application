@@ -11,11 +11,11 @@ function ProfessionalInfo({
   startDate = startDate || '2012-12-31';
   endDate = endDate || '2012-12-31';
   companyAddress = companyAddress || 'Somewhere over the rainbow';
-  companyName = companyName || 'Another Failed AI startup';
+  companyName = companyName || 'Another AI startup';
   positionTitle = positionTitle || 'Software Developer';
   workInfo =
     workInfo ||
-    'Did some software enginnering work; oo wait, does that makes me an engineer?? noo waaayy..';
+    'Did some software modification/creation work; oou wait, does that makes me an engineer?? noo waaayy..';
 
   return (
     <article>
@@ -26,10 +26,8 @@ function ProfessionalInfo({
 
       <div>
         <strong>{companyName}</strong>
-        <br />
-        <span>{companyAddress}</span>
-        <br />
-        <span>{positionTitle}</span>
+        <div>Company location: {companyAddress}</div>
+        <div>My role: {positionTitle}</div>
         <p>{workInfo}</p>
       </div>
     </article>

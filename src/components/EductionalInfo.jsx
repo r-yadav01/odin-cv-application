@@ -22,10 +22,8 @@ function EducationInfo({
 
       <div>
         <strong>{schoolName}</strong>
-        <br />
-        <span>{qualificationTitle}</span>
-        <br />
-        <span>{address}</span>
+        <div>{qualificationTitle}</div>
+        <div>{address}</div>
       </div>
     </article>
   );

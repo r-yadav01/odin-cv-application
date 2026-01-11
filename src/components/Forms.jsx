@@ -58,6 +58,7 @@ function Forms({ setFormFields, formFields }) {
               id='address'
               name='address'
               value={formFields.address}
+              placeholder='if homeless, can be ignored'
               onChange={handleFieldUpdate}
             />
           </div>
@@ -140,7 +141,7 @@ function Forms({ setFormFields, formFields }) {
               id='position'
               name='workPosition'
               value={formFields.workPosition}
-              placeholder='work title'
+              placeholder='your role at this company'
               onChange={handleFieldUpdate}
             />
           </div>
@@ -181,7 +182,7 @@ function Forms({ setFormFields, formFields }) {
               name='workDetails'
               id='work'
               value={formFields.workDetails}
-              placeholder='what did you worked at this company?'
+              placeholder='what did you worked upon at this company?'
               onChange={handleFieldUpdate}
             ></textarea>
           </div>

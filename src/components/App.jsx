@@ -13,11 +13,11 @@ function App() {
     address: '',
     school: '',
     degree: '',
-    schoolStart: '2008-12-31',
-    schoolEnd: '2008-12-31',
+    schoolStart: '',
+    schoolEnd: '',
     schoolAddress: '',
-    workStart: '2025-01-01',
-    workEnd: '2025-01-01',
+    workStart: '',
+    workEnd: '',
     workPosition: '',
     workCompany: '',
     workDetails: '',
@@ -35,6 +35,8 @@ function App() {
         </section>
 
         <div className={styles.cv}>
+          <h1>CV Application build using reactjs</h1>
+
           <section className={styles.basicInfo}>
             <h2>Basic Info</h2>
             <BasicInfo
@@ -45,7 +47,7 @@ function App() {
             />
           </section>
 
-          <section className={styles.educationInfo}>
+          <section className={styles.educationalInfo}>
             <h2>Educational Background</h2>
             <EducationInfo
               schoolName={formFields.school}
