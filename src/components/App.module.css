@@ -25,5 +25,7 @@
 .professionalInfo {
   padding: 1rem 2rem;
   margin-bottom: 3rem;
-  border: 4px dashed black;
+  border: 4px dashed darkslategray;
+  outline: 4px solid darkslategray;
+  outline-offset: 4px;
 }
