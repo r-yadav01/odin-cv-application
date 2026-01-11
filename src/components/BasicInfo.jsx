@@ -1,9 +1,9 @@
-function BasicInfo({
-  name = 'Jon Doe',
-  email = 'jon_doe@somedomain.com',
-  phoneNumber = '9876543210',
-  address = "ISS, Near Earth's surface",
-}) {
+function BasicInfo({ name, email, phoneNumber, address }) {
+  name = name || 'Jon Doe';
+  email = email || 'jon_doe@somedomain.com';
+  phoneNumber = phoneNumber || '9876543210';
+  address = address || "Somewhere on Earth's surface";
+
   return (
     <header>
       <h1>{name}</h1>
